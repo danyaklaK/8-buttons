@@ -55,9 +55,6 @@
 
 Все задания объединены в одном проекте. Переход между формами осуществляется через создание экземпляра нужной формы и вызова метода Show.
 
-<img width="1236" height="535" alt="image" src="https://github.com/user-attachments/assets/8956e5a2-0e90-482e-ba2f-d618f7555ed1" />
-
-
 ### Контакты
 
 <p align="left"> <a href="https://www.github.com/danyaklaK" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
