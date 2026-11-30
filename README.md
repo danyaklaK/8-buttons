@@ -1,3 +1,11 @@
+# 8-buttons
+Привет 👋 Моё имя Данила
+================================
+
+* 🌍  Родился я в Красноярске
+* ✉️  Моя почта: [danila.bezrukix@bk.ru](mailto:danila.bezrukix@bk.ru)
+* 🧠  Учусь я в КФЭК
+
 В этом репозитории собраны восемь заданий по Windows Forms, объединенных в одно приложение в Visual Studio. При запуске открывается главное окно, откуда можно перейти к любой из восьми задач. Каждое задание открывается в отдельной форме.
 ![Выбор задания](/screenshots/Выбор%20задания.png)
 Первое задание, игра «Угадай число». Программа загадывает случайное число от 1 до 100. Пользователь вводит свои варианты в поле ввода, а программа подсказывает, больше загаданное число или меньше. Справа от подсказки отображается количество сделанных попыток. Когда число угадано, сверху появляется надпись "ВЫ УГАДАЛИ!", а поле ввода блокируется. Кнопка «заново» сбрасывает игру и загадывает новое число. За это отвечают переменные secretNumber для хранения загаданного числа и attempts для подсчета попыток.
@@ -28,3 +36,10 @@
 ![Задание 8 Вариант 1](/screenshots/Задание%208%20(Вариант%201).png)
 ![Задание 8 Вариант 2](/screenshots/Задание%208%20(Вариант%202).png)
 Все задания объединены в одном проекте. Переход между формами осуществляется через создание экземпляра нужной формы и вызова метода Show.
+
+<img width="1236" height="535" alt="image" src="https://github.com/user-attachments/assets/8956e5a2-0e90-482e-ba2f-d618f7555ed1" />
+
+
+### Контакты
+
+<p align="left"> <a href="https://www.github.com/danyaklaK" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
